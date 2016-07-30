@@ -1,7 +1,7 @@
 # Развитие
-[Кияткин Антон](https://github.com/akiyatkin)
-[Юлия Нестер](https://github.com/julianester)
+- [Кияткин Антон](https://github.com/akiyatkin)
+- [Юлия Нестер](https://github.com/julianester)
 
 # Аттестация
-[Кияткин Антон](https://github.com/akiyatkin)
+- [Кияткин Антон](https://github.com/akiyatkin)
 
